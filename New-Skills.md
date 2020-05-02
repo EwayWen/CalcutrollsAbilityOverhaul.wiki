@@ -8,8 +8,6 @@ Teleports all enemies in the range of this spell to the center. Roots them for o
 Knocks back characters in range.
 ### Stormstrike
 Adds an arcing electric projectile to your weapons. It electrifies surfaces.
-### Water Veil
-Target gains elemental resistance.
 ## Geomancer
 
 ## Huntsman
@@ -21,6 +19,8 @@ Target health and armor are restored to full. Target is frozen for one turn.
 Applies additional water damage to your weapon. Restores armor on hit.
 ### Source Rain
 Rain spell that generates source puddles.
+### Water Veil
+Target gains elemental resistance.
 
 Note: The main reason to use this spell is to conveniently replenish source. Since it can be used in battle, it has quite high requirements.
 

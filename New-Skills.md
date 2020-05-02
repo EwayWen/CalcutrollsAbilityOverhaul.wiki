@@ -16,7 +16,7 @@ Gain increased resistances at the cost of reduced movement speed and teleport/ju
 ## Huntsman
 #####
 ## Hydrosophist
-### Cryogenic Stasis
+### Flash Freeze
 Target health and armor are restored to full. Target is frozen for one turn.
 ### Sapping Blades
 Applies additional water damage to your weapon. Restores armor on hit.

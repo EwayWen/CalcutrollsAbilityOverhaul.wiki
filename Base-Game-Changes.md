@@ -3,7 +3,7 @@ This page lists the changes made to existing skills.
 #####
 ## Aerothurge
 ### Blessed Smoke Cloud
-AP cost reduced to 1 (from 2). Source cost reduced to 0 (from 2). Memory cost reduced to 1 (from 2). Range reduced to 9 (from 13).
+AP cost reduced to 1 (from 2). Source cost reduced to 0 (from 2). Memory cost reduced to 1 (from 2). Range reduced to 9 (from 13). Surface radius reduced to 2 (from 4).
 ### Favorable Wind
 Movement speed bonus increased to 2.5 (from 1.5).
 ### Suffocating (status)

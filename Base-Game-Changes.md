@@ -3,7 +3,7 @@ This page lists the changes made to existing skills.
 #####
 ## Aerothurge
 ### Blessed Smoke Cloud
-AP cost reduced to 1 (from 2). Source cost reduced to 1 (from 2). Memory cost reduced to 1 (from 2). Range reduced to 9 (from 13).
+AP cost reduced to 1 (from 2). Source cost reduced to 0 (from 2). Memory cost reduced to 1 (from 2). Range reduced to 9 (from 13).
 ### Favorable Wind
 Movement speed bonus increased to 2.5 (from 1.5).
 ### Suffocating (status)
@@ -24,6 +24,14 @@ Damage increased to 90 (from 40). Applies poison on hit.
 Requires ranged weapon. Range reduced to 10 (from 13). No longer gives haste.
 #####
 ## Hydosophist
+### Blood Rain
+AP cost reduced from 2 to 1. Amount of blood created increased.
+### Hail Strike
+AP cost reduced from 3 to 2. Damage decreased from 120 to 100.
+### Shatter
+AP cost reduced from 4 to 3. Kill Threshold increased from 10% to 50%.
+### Ice Fan
+AP cost reduced from 3 to 2. Damage decreased from 135 to 100.
 #####
 ## Necromancer
 ### Black Shroud

@@ -46,6 +46,10 @@ Duration increased to 3 (from 2). Requirements changed to 2 polymorph, 2 element
 Debuff duration increased to 3 (from 2). Resistance debuff reduced to 25 (from 50). Penetrates magic armor.
 ### Steel Skin
 AP cost reduced to 1 (from 2).
+### Bull Rush
+Rush damage increased from 75 to 90.
+### Medusa Head
+AP cost reduced to 1 (from 2).
 #####
 ## Pyrokinetic
 ### Firebrand (status)
